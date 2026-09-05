@@ -1,0 +1,767 @@
+# Статус перевода - No Time (RU)
+
+Версия перевода: **1.0.0**
+
+_Файлов всего: **703**, из них переведено: **20** (2.8%)._
+
+
+## По разделам
+
+| Раздел | Файлов | Переведено файлов | % файлов | % текста (по символам) |
+|---|---:|---:|---:|---:|
+| Books | 199 | 0 | 0.0% | 0.0% |
+| Dialog | 198 | 0 | 0.0% | 0.0% |
+| Quests | 56 | 0 | 0.0% | 0.0% |
+| Computer | 55 | 0 | 0.0% | 0.0% |
+| BookStand | 44 | 0 | 0.0% | 0.0% |
+| Radio | 38 | 0 | 0.0% | 0.0% |
+| _(корневые файлы)_ | 37 | 15 | 40.5% | 17.2% |
+| UI | 22 | 2 | 9.1% | 4.9% |
+| Programs | 16 | 0 | 0.0% | 0.0% |
+| Comic | 9 | 0 | 0.0% | 0.0% |
+| Options | 6 | 0 | 0.0% | 0.0% |
+| Npc | 6 | 0 | 0.0% | 0.0% |
+| Intro | 5 | 0 | 0.0% | 0.0% |
+| Interaction | 4 | 0 | 0.0% | 0.0% |
+| Astronomy | 3 | 0 | 0.0% | 0.0% |
+| Time | 3 | 3 | 100.0% | 100.0% |
+| Welcome | 2 | 0 | 0.0% | 0.0% |
+| **Итого** | **703** | **20** | **2.8%** | **1.3%** |
+
+## ✅ Полностью переведено (20)
+
+- [x] `Borders.txt`
+- [x] `CarObjects.txt`
+- [x] `GameOver.txt`
+- [x] `Job.txt`
+- [x] `JobCitizen.txt`
+- [x] `JobItems.txt`
+- [x] `MainMenu.txt`
+- [x] `MenuLoadStats.txt`
+- [x] `MenuLoadText.txt`
+- [x] `Multiplayer.txt`
+- [x] `Objectnames.txt`
+- [x] `UseItem.txt`
+- [x] `_ModSetting.txt`
+- [x] `specialEffectDescription.txt`
+- [x] `specialEffectName.txt`
+- [x] `UI/saveUI.txt`
+- [x] `UI/timeTable.txt`
+- [x] `Time/Days.txt`
+- [x] `Time/Months.txt`
+- [x] `Time/MonthsShort.txt`
+
+## 🟡 Частично переведено (2)
+
+- [ ] `InGameMessage.txt` - примерно 3% готово
+- [ ] `UI/videosequence.txt` - примерно 31% готово
+
+## ❌ Требуют перевода (671)
+
+<details><summary>Развернуть полный список</summary>
+
+
+**(корень)** (21)
+- [ ] `AccordionDoor.txt`
+- [ ] `AccordionDoor2.txt`
+- [ ] `CarCustom.txt`
+- [ ] `CarCustomDescr.txt`
+- [ ] `CarEditor.txt`
+- [ ] `Credits.txt`
+- [ ] `InfoBoard.txt`
+- [ ] `Interact.txt`
+- [ ] `ItemDescription.txt`
+- [ ] `Itemnames.txt`
+- [ ] `MapMarkers.txt`
+- [ ] `PirateDoor.txt`
+- [ ] `SafeHouseEnv.txt`
+- [ ] `SafeHouseObj.txt`
+- [ ] `Sandbox.txt`
+- [ ] `SteamWorkshop.txt`
+- [ ] `TemporalCrime.txt`
+- [ ] `TrainStations.txt`
+- [ ] `WorldEditor.txt`
+- [ ] `_LangSetting.txt`
+- [ ] `_Mod.txt`
+
+**Astronomy** (3)
+- [ ] `Astronomy/celestialDesc.txt`
+- [ ] `Astronomy/celestialOb.txt`
+- [ ] `Astronomy/spaceBase.txt`
+
+**BookStand** (44)
+- [ ] `BookStand/AntiVenom0.txt`
+- [ ] `BookStand/AntiVenom1.txt`
+- [ ] `BookStand/Antillness0.txt`
+- [ ] `BookStand/Antillness1.txt`
+- [ ] `BookStand/Archos0.txt`
+- [ ] `BookStand/Archos1.txt`
+- [ ] `BookStand/BillboardEdward0.txt`
+- [ ] `BookStand/BillboardEdward1.txt`
+- [ ] `BookStand/BillboardSmuggle0.txt`
+- [ ] `BookStand/BlackPowder0.txt`
+- [ ] `BookStand/BlackPowder1.txt`
+- [ ] `BookStand/Herb0.txt`
+- [ ] `BookStand/Herb1.txt`
+- [ ] `BookStand/Herring0.txt`
+- [ ] `BookStand/Herring1.txt`
+- [ ] `BookStand/Monch0.txt`
+- [ ] `BookStand/Monch1.txt`
+- [ ] `BookStand/SeaTrade0.txt`
+- [ ] `BookStand/SouthMarsh0.txt`
+- [ ] `BookStand/SouthMarsh1.txt`
+- [ ] `BookStand/SouthMarsh2.txt`
+- [ ] `BookStand/SouthMarsh3.txt`
+- [ ] `BookStand/Strength0.txt`
+- [ ] `BookStand/Strength1.txt`
+- [ ] `BookStand/WarWithTheNords0.txt`
+- [ ] `BookStand/WarWithTheNords1.txt`
+- [ ] `BookStand/WarWithTheNords2.txt`
+- [ ] `BookStand/WarWithTheNords3.txt`
+- [ ] `BookStand/adventure0.txt`
+- [ ] `BookStand/adventure1.txt`
+- [ ] `BookStand/adventure10.txt`
+- [ ] `BookStand/adventure11.txt`
+- [ ] `BookStand/adventure2.txt`
+- [ ] `BookStand/adventure3.txt`
+- [ ] `BookStand/adventure4.txt`
+- [ ] `BookStand/adventure5.txt`
+- [ ] `BookStand/adventure6.txt`
+- [ ] `BookStand/adventure7.txt`
+- [ ] `BookStand/adventure8.txt`
+- [ ] `BookStand/adventure9.txt`
+- [ ] `BookStand/cowwar0.txt`
+- [ ] `BookStand/cowwar1.txt`
+- [ ] `BookStand/cowwar2.txt`
+- [ ] `BookStand/cowwar3.txt`
+
+**Books** (198)
+- [ ] `Books/Newspaper.txt`
+- [ ] `Books/NewspaperAlt.txt`
+- [ ] `Books/NewspaperFuture.txt`
+- [ ] `Books/NewspaperFutureII.txt`
+- [ ] `Books/NewspaperSpecial.txt`
+- [ ] `Books/Log/log0.txt`
+- [ ] `Books/Log/log1.txt`
+- [ ] `Books/Log/log2.txt`
+- [ ] `Books/Log/log3.txt`
+- [ ] `Books/Log/log4.txt`
+- [ ] `Books/Log/log5.txt`
+- [ ] `Books/EdsMessage/EdsMessage0.txt`
+- [ ] `Books/EdsMessage/EdsMessage1.txt`
+- [ ] `Books/EdsMessage/EdsMessage2.txt`
+- [ ] `Books/FreeRoam/Freeroam0.txt`
+- [ ] `Books/FreeRoam/Freeroam1.txt`
+- [ ] `Books/FreeRoam/Freeroam2.txt`
+- [ ] `Books/GuardsNote/guardNote0.txt`
+- [ ] `Books/GuardsNote/guardNote1.txt`
+- [ ] `Books/HVD Note/0hvd.txt`
+- [ ] `Books/HVD Note/1hvd.txt`
+- [ ] `Books/TemporalPhysics/TemporalPhysics0.txt`
+- [ ] `Books/TemporalPhysics/TemporalPhysics1.txt`
+- [ ] `Books/TemporalPhysics/TemporalPhysics2.txt`
+- [ ] `Books/TemporalPhysics/TemporalPhysics3.txt`
+- [ ] `Books/TemporalPhysics/TemporalPhysics4.txt`
+- [ ] `Books/TemporalPhysics/TemporalPhysics5.txt`
+- [ ] `Books/ACCase/accase0.txt`
+- [ ] `Books/ACCase/accase1.txt`
+- [ ] `Books/ACCase/accase2.txt`
+- [ ] `Books/ACCase/accase3.txt`
+- [ ] `Books/PrisonNote/prisonNote0.txt`
+- [ ] `Books/PrisonNote/prisonNote1.txt`
+- [ ] `Books/CreatureBook/Creature0.txt`
+- [ ] `Books/CreatureBook/Creature1.txt`
+- [ ] `Books/CreatureBook/Creature2.txt`
+- [ ] `Books/CreatureBook/Creature3.txt`
+- [ ] `Books/CreatureBook/Creature4.txt`
+- [ ] `Books/Hillmen/Hillmen.txt`
+- [ ] `Books/Hillmen/HillmenAlt.txt`
+- [ ] `Books/Hillmen/HillmenAlt2.txt`
+- [ ] `Books/Hillmen/retributionist.txt`
+- [ ] `Books/Kamambum/kamambum0.txt`
+- [ ] `Books/Kamambum/kamambum1.txt`
+- [ ] `Books/Kamambum/kamambum2.txt`
+- [ ] `Books/1920Case/1920Case0.txt`
+- [ ] `Books/1920Case/1920Case1.txt`
+- [ ] `Books/1920Case/1920Case2.txt`
+- [ ] `Books/1920Case/1920Case3.txt`
+- [ ] `Books/1871Case/1871Case0.txt`
+- [ ] `Books/1871Case/1871Case0A.txt`
+- [ ] `Books/1871Case/1871Case0B.txt`
+- [ ] `Books/1871Case/1871Case0C.txt`
+- [ ] `Books/1871Case/1871Case1.txt`
+- [ ] `Books/1871Case/1871Case1A.txt`
+- [ ] `Books/1871Case/1871Case2.txt`
+- [ ] `Books/VitalInfo/vitalInfo0.txt`
+- [ ] `Books/VitalInfo/vitalInfo1.txt`
+- [ ] `Books/VitalInfo/vitalInfo2.txt`
+- [ ] `Books/ArcheologyBook/Archeology0.txt`
+- [ ] `Books/ArcheologyBook/Archeology1.txt`
+- [ ] `Books/ArcheologyBook/Archeology2.txt`
+- [ ] `Books/ArcheologyBook/Archeology3.txt`
+- [ ] `Books/ArcheologyBook/Archeology4.txt`
+- [ ] `Books/ArcheologyBook/Archeology5.txt`
+- [ ] `Books/ArcheologyBook/Archeology6.txt`
+- [ ] `Books/ArcheologyBook/Archeology6B.txt`
+- [ ] `Books/ArcheologyBook/Archeology7.txt`
+- [ ] `Books/ArcheologyBook/Archeology7B.txt`
+- [ ] `Books/ArcheologyBook/Archeology8.txt`
+- [ ] `Books/ArcheologyBook/Archeology9.txt`
+- [ ] `Books/CulinaryBook/Culinary0.txt`
+- [ ] `Books/CulinaryBook/Culinary1.txt`
+- [ ] `Books/CulinaryBook/Culinary2.txt`
+- [ ] `Books/CulinaryBook/Culinary3.txt`
+- [ ] `Books/CulinaryBook/Culinary4.txt`
+- [ ] `Books/CulinaryBook/Culinary5.txt`
+- [ ] `Books/UnusefulNotes/unuseful0.txt`
+- [ ] `Books/UnusefulNotes/unuseful1.txt`
+- [ ] `Books/UnusefulNotes/unuseful2.txt`
+- [ ] `Books/UnusefulNotes/unuseful3.txt`
+- [ ] `Books/Delgado/Delgado0.txt`
+- [ ] `Books/Delgado/Delgado1.txt`
+- [ ] `Books/Delgado/Delgado2.txt`
+- [ ] `Books/Delgado/Delgado3.txt`
+- [ ] `Books/FlowerBook/Flower0.txt`
+- [ ] `Books/FlowerBook/Flower1.txt`
+- [ ] `Books/FlowerBook/Flower2.txt`
+- [ ] `Books/FlowerBook/Flower3.txt`
+- [ ] `Books/Notes/notes0.txt`
+- [ ] `Books/Notes/notes1.txt`
+- [ ] `Books/Notes/notes2.txt`
+- [ ] `Books/Messages/msg6/msg60.txt`
+- [ ] `Books/Messages/msg6/msg61.txt`
+- [ ] `Books/Messages/msg6/msg62.txt`
+- [ ] `Books/Messages/msg6/msg63.txt`
+- [ ] `Books/Messages/msg6/msg64.txt`
+- [ ] `Books/Messages/msg6/msg65.txt`
+- [ ] `Books/Messages/msg6/msg66.txt`
+- [ ] `Books/Messages/msg5/msg50.txt`
+- [ ] `Books/Messages/msg5/msg51.txt`
+- [ ] `Books/Messages/msg5/msg52.txt`
+- [ ] `Books/Messages/msg5/msg53.txt`
+- [ ] `Books/Messages/msg5/msg54.txt`
+- [ ] `Books/Messages/msg5/msg55.txt`
+- [ ] `Books/Messages/msg5/msg56.txt`
+- [ ] `Books/Messages/msg5/msg57.txt`
+- [ ] `Books/Messages/msg5/msg58.txt`
+- [ ] `Books/Messages/msg2/msg20.txt`
+- [ ] `Books/Messages/msg2/msg21.txt`
+- [ ] `Books/Messages/msg2/msg22.txt`
+- [ ] `Books/Messages/msg2/msg23.txt`
+- [ ] `Books/Messages/msg2/msg24.txt`
+- [ ] `Books/Messages/msg2/msg25.txt`
+- [ ] `Books/Messages/msg2/msg26.txt`
+- [ ] `Books/Messages/msg4/msg40.txt`
+- [ ] `Books/Messages/msg4/msg41.txt`
+- [ ] `Books/Messages/msg4/msg42.txt`
+- [ ] `Books/Messages/msg4/msg43.txt`
+- [ ] `Books/Messages/msg4/msg44.txt`
+- [ ] `Books/Messages/msg4/msg45.txt`
+- [ ] `Books/Messages/msg4/msg46.txt`
+- [ ] `Books/Messages/msg4/msg47.txt`
+- [ ] `Books/Messages/msg4/msg48.txt`
+- [ ] `Books/Messages/msg3/msg30.txt`
+- [ ] `Books/Messages/msg3/msg31.txt`
+- [ ] `Books/Messages/msg3/msg32.txt`
+- [ ] `Books/Messages/msg3/msg33.txt`
+- [ ] `Books/Messages/msg3/msg34.txt`
+- [ ] `Books/Messages/msg3/msg35.txt`
+- [ ] `Books/Messages/msg3/msg36.txt`
+- [ ] `Books/Messages/msg3/msg37.txt`
+- [ ] `Books/The Dunabond/dunabond0.txt`
+- [ ] `Books/The Dunabond/dunabond1.txt`
+- [ ] `Books/AntiGravity/AntiGravity0.txt`
+- [ ] `Books/AntiGravity/AntiGravity1.txt`
+- [ ] `Books/AntiGravity/AntiGravity2.txt`
+- [ ] `Books/AntiGravity/AntiGravity3.txt`
+- [ ] `Books/AntiGravity/AntiGravity4.txt`
+- [ ] `Books/AntiGravity/AntiGravity5.txt`
+- [ ] `Books/Diary/Diary0.txt`
+- [ ] `Books/Diary/Diary1.txt`
+- [ ] `Books/Diary/Diary2.txt`
+- [ ] `Books/Diary/Diary3.txt`
+- [ ] `Books/UrbanBook/Urban0.txt`
+- [ ] `Books/UrbanBook/Urban1.txt`
+- [ ] `Books/UrbanBook/Urban2.txt`
+- [ ] `Books/UrbanBook/Urban3.txt`
+- [ ] `Books/UrbanBook/Urban4.txt`
+- [ ] `Books/UrbanBook/Urban5.txt`
+- [ ] `Books/UrbanBook/Urban6.txt`
+- [ ] `Books/UrbanBook/Urban7.txt`
+- [ ] `Books/UrbanBook/Urban8.txt`
+- [ ] `Books/UrbanBook/Urban9.txt`
+- [ ] `Books/WildWest/james.txt`
+- [ ] `Books/WildWest/retributionist.txt`
+- [ ] `Books/BoxItems/notes0.txt`
+- [ ] `Books/BoxItems/notes1.txt`
+- [ ] `Books/BoxItems/notes2.txt`
+- [ ] `Books/BoxItems/notes3.txt`
+- [ ] `Books/FacilityOrder/facilityOrd0.txt`
+- [ ] `Books/FacilityOrder/facilityOrd1.txt`
+- [ ] `Books/FacilityOrder/facilityOrd2.txt`
+- [ ] `Books/DimensionGate/dimGate0.txt`
+- [ ] `Books/DimensionGate/dimGate0B.txt`
+- [ ] `Books/DimensionGate/dimGate1.txt`
+- [ ] `Books/DimensionGate/dimGate1B.txt`
+- [ ] `Books/DimensionGate/dimGate2.txt`
+- [ ] `Books/DimensionGate/dimGate2B.txt`
+- [ ] `Books/DimensionGate/dimGate3.txt`
+- [ ] `Books/DimensionGate/dimGate3B.txt`
+- [ ] `Books/DimensionGate/dimGate4.txt`
+- [ ] `Books/Don/don.txt`
+- [ ] `Books/SodaPerfect/SodaPerfect0.txt`
+- [ ] `Books/SodaPerfect/SodaPerfect1.txt`
+- [ ] `Books/SodaPerfect/SodaPerfect2.txt`
+- [ ] `Books/SodaPerfect/SodaPerfect3.txt`
+- [ ] `Books/SodaPerfect/SodaPerfect4.txt`
+- [ ] `Books/SodaPerfect/SodaPerfect5.txt`
+- [ ] `Books/Mim/Edward.txt`
+- [ ] `Books/Mim/Mim0.txt`
+- [ ] `Books/Mim/Mim1.txt`
+- [ ] `Books/Mim/Mim2.txt`
+- [ ] `Books/GeographyBook/GeographyBook0.txt`
+- [ ] `Books/GeographyBook/GeographyBook1.txt`
+- [ ] `Books/GeographyBook/GeographyBook2.txt`
+- [ ] `Books/GeographyBook/GeographyBook3.txt`
+- [ ] `Books/GeographyBook/GeographyBook4.txt`
+- [ ] `Books/GeographyBook/GeographyBook5.txt`
+- [ ] `Books/GeographyBook/GeographyBook6.txt`
+- [ ] `Books/GeographyBook/GeographyBook7.txt`
+- [ ] `Books/GeographyBook/GeographyBook8.txt`
+- [ ] `Books/Edwards Diary/EdDiary0.txt`
+- [ ] `Books/Edwards Diary/EdDiary1.txt`
+- [ ] `Books/Edwards Diary/EdDiary2.txt`
+- [ ] `Books/Edwards Diary/EdDiary3.txt`
+- [ ] `Books/The Cow Wars/cowwar0.txt`
+- [ ] `Books/The Cow Wars/cowwar1.txt`
+
+**Comic** (9)
+- [ ] `Comic/1.txt`
+- [ ] `Comic/1A.txt`
+- [ ] `Comic/2.txt`
+- [ ] `Comic/2B.txt`
+- [ ] `Comic/2C.txt`
+- [ ] `Comic/3.txt`
+- [ ] `Comic/3B.txt`
+- [ ] `Comic/3C.txt`
+- [ ] `Comic/menu.txt`
+
+**Computer** (55)
+- [ ] `Computer/system.txt`
+- [ ] `Computer/computers/AAgun.txt`
+- [ ] `Computer/computers/AAgun0.txt`
+- [ ] `Computer/computers/ATMOpc.txt`
+- [ ] `Computer/computers/ATMOpc0.txt`
+- [ ] `Computer/computers/ATMOpc1.txt`
+- [ ] `Computer/computers/AuroraCaptainPC.txt`
+- [ ] `Computer/computers/AuroraCaptainPC0.txt`
+- [ ] `Computer/computers/AuroraCaptainPC1.txt`
+- [ ] `Computer/computers/Auroracore.txt`
+- [ ] `Computer/computers/Auroracore0.txt`
+- [ ] `Computer/computers/CORElog.txt`
+- [ ] `Computer/computers/CORElog0.txt`
+- [ ] `Computer/computers/CORElog1.txt`
+- [ ] `Computer/computers/CORElog2.txt`
+- [ ] `Computer/computers/COREmain.txt`
+- [ ] `Computer/computers/COREmain0.txt`
+- [ ] `Computer/computers/CrimsonMansion.txt`
+- [ ] `Computer/computers/CrimsonMansion0.txt`
+- [ ] `Computer/computers/CrimsonMansion1.txt`
+- [ ] `Computer/computers/CrimsonOffice.txt`
+- [ ] `Computer/computers/CrimsonOfficePC0.txt`
+- [ ] `Computer/computers/CrimsonOfficePC1.txt`
+- [ ] `Computer/computers/CrimsonUnderground.txt`
+- [ ] `Computer/computers/CrimsonUnderground0.txt`
+- [ ] `Computer/computers/Door.txt`
+- [ ] `Computer/computers/Door0.txt`
+- [ ] `Computer/computers/Door1.txt`
+- [ ] `Computer/computers/EntryLogs.txt`
+- [ ] `Computer/computers/EntryLogs0.txt`
+- [ ] `Computer/computers/EntryLogs1.txt`
+- [ ] `Computer/computers/Facility.txt`
+- [ ] `Computer/computers/Facility0.txt`
+- [ ] `Computer/computers/Facility1.txt`
+- [ ] `Computer/computers/FredPC.txt`
+- [ ] `Computer/computers/FredPC0.txt`
+- [ ] `Computer/computers/Manhofer.txt`
+- [ ] `Computer/computers/Manhofer0.txt`
+- [ ] `Computer/computers/MimCart.txt`
+- [ ] `Computer/computers/MimCart0.txt`
+- [ ] `Computer/computers/MimCart0B.txt`
+- [ ] `Computer/computers/MimCart1.txt`
+- [ ] `Computer/computers/MimPrison.txt`
+- [ ] `Computer/computers/MimPrison0.txt`
+- [ ] `Computer/computers/MimPrison1.txt`
+- [ ] `Computer/computers/ProloguePC.txt`
+- [ ] `Computer/computers/ProloguePC0.txt`
+- [ ] `Computer/computers/ProloguePC1.txt`
+- [ ] `Computer/computers/ProloguePC2.txt`
+- [ ] `Computer/computers/WestWoodDeliveryOrder.txt`
+- [ ] `Computer/computers/WestWoodDeliveryOrder0.txt`
+- [ ] `Computer/computers/Wing.txt`
+- [ ] `Computer/computers/Wing0.txt`
+- [ ] `Computer/computers/_Commands.txt`
+- [ ] `Computer/computers/_Commands0.txt`
+
+**Dialog** (197)
+- [ ] `Dialog/CitizenDialogue.txt`
+- [ ] `Dialog/MechanicRemarks.txt`
+- [ ] `Dialog/NPCJob.txt`
+- [ ] `Dialog/NPCJobDescription.txt`
+- [ ] `Dialog/NPCgreetings.txt`
+- [ ] `Dialog/NPCspecialRole.txt`
+- [ ] `Dialog/Police.txt`
+- [ ] `Dialog/ShoppingAlarm.txt`
+- [ ] `Dialog/ShoppingAlarm2.txt`
+- [ ] `Dialog/SpecialSequence.txt`
+- [ ] `Dialog/TimeEventLines.txt`
+- [ ] `Dialog/Trader.txt`
+- [ ] `Dialog/TranslatorStuff.txt`
+- [ ] `Dialog/Quest/3/EdwardGun.txt`
+- [ ] `Dialog/Quest/54/Credits.txt`
+- [ ] `Dialog/Quest/54/Crimson.txt`
+- [ ] `Dialog/Quest/54/EdwardSafehouse.txt`
+- [ ] `Dialog/Quest/39/Fredich.txt`
+- [ ] `Dialog/Quest/39/LastSequence.txt`
+- [ ] `Dialog/Quest/39/LordStefular.txt`
+- [ ] `Dialog/Quest/39/Marvin.txt`
+- [ ] `Dialog/Quest/39/PaterStefan.txt`
+- [ ] `Dialog/Quest/23/AthorDiverting.txt`
+- [ ] `Dialog/Quest/23/JasonDiverting.txt`
+- [ ] `Dialog/Quest/23/MichaelDiverting.txt`
+- [ ] `Dialog/Quest/23/SequenceDiverting.txt`
+- [ ] `Dialog/Quest/23/SequenceDivertingII.txt`
+- [ ] `Dialog/Quest/33/TheAurora.txt`
+- [ ] `Dialog/Quest/8/AthorMissing.txt`
+- [ ] `Dialog/Quest/8/HenryMissing.txt`
+- [ ] `Dialog/Quest/42/Lines.txt`
+- [ ] `Dialog/Quest/42/WantedPoster.txt`
+- [ ] `Dialog/Quest/5/AthorEnhancements.txt`
+- [ ] `Dialog/Quest/5/EdwardFacility.txt`
+- [ ] `Dialog/Quest/17/Eleanor.txt`
+- [ ] `Dialog/Quest/17/Lukas.txt`
+- [ ] `Dialog/Quest/35/Escape.txt`
+- [ ] `Dialog/Quest/35/HouseKeeper.txt`
+- [ ] `Dialog/Quest/26/AgentsPrologue.txt`
+- [ ] `Dialog/Quest/26/EdwardPrologue.txt`
+- [ ] `Dialog/Quest/27/EdwardCoffee.txt`
+- [ ] `Dialog/Quest/46/SodaManiac.txt`
+- [ ] `Dialog/Quest/9/AthorTracked.txt`
+- [ ] `Dialog/Quest/48/BackHome.txt`
+- [ ] `Dialog/Quest/48/Edward.txt`
+- [ ] `Dialog/Quest/48/EdwardCell.txt`
+- [ ] `Dialog/Quest/48/Escape.txt`
+- [ ] `Dialog/Quest/48/LukeCell.txt`
+- [ ] `Dialog/Quest/48/Mim.txt`
+- [ ] `Dialog/Quest/2/Fredich.txt`
+- [ ] `Dialog/Quest/2/PlayerNames.txt`
+- [ ] `Dialog/Quest/11/Smuggling.txt`
+- [ ] `Dialog/Quest/25/TLSBill.txt`
+- [ ] `Dialog/Quest/25/TLSBlackHole.txt`
+- [ ] `Dialog/Quest/25/TLSCrimson.txt`
+- [ ] `Dialog/Quest/25/TLSEdward.txt`
+- [ ] `Dialog/Quest/25/TLSHenry.txt`
+- [ ] `Dialog/Quest/25/TLSWarning.txt`
+- [ ] `Dialog/Quest/25/TLSWestwood.txt`
+- [ ] `Dialog/Quest/13/CrimsonBaseOfActions.txt`
+- [ ] `Dialog/Quest/13/EdwardBaseOfActions.txt`
+- [ ] `Dialog/Quest/13/HenryBaseOfActions.txt`
+- [ ] `Dialog/Quest/13/WestwoodBaseOfActions.txt`
+- [ ] `Dialog/Quest/6/AthorEnhancements.txt`
+- [ ] `Dialog/Quest/14/MansionCrimson.txt`
+- [ ] `Dialog/Quest/19/QfeCrimson.txt`
+- [ ] `Dialog/Quest/19/QfeEdward.txt`
+- [ ] `Dialog/Quest/19/QfeNative.txt`
+- [ ] `Dialog/Quest/19/QfeNuke.txt`
+- [ ] `Dialog/Quest/19/QfeYoungEdward.txt`
+- [ ] `Dialog/Quest/29/Agent.txt`
+- [ ] `Dialog/Quest/29/CrabMan.txt`
+- [ ] `Dialog/Quest/29/Rampone.txt`
+- [ ] `Dialog/Quest/29/SequenceEnd.txt`
+- [ ] `Dialog/Quest/29/TheDon.txt`
+- [ ] `Dialog/Quest/29/Westwood.txt`
+- [ ] `Dialog/Quest/30/BartenderTom.txt`
+- [ ] `Dialog/Quest/30/Broda.txt`
+- [ ] `Dialog/Quest/30/Edgar.txt`
+- [ ] `Dialog/Quest/30/FatherPreminius.txt`
+- [ ] `Dialog/Quest/30/Igor.txt`
+- [ ] `Dialog/Quest/30/Ragnar.txt`
+- [ ] `Dialog/Quest/53/arenaMaster.txt`
+- [ ] `Dialog/Quest/49/AttackOnEleeh.txt`
+- [ ] `Dialog/Quest/49/Companions.txt`
+- [ ] `Dialog/Quest/49/Edward.txt`
+- [ ] `Dialog/Quest/49/PlanetDialogue.txt`
+- [ ] `Dialog/Quest/24/PiratesLife.txt`
+- [ ] `Dialog/Quest/51/smith.txt`
+- [ ] `Dialog/Quest/36/Camodo.txt`
+- [ ] `Dialog/Quest/36/CamodoNames.txt`
+- [ ] `Dialog/Quest/52/ewald.txt`
+- [ ] `Dialog/Quest/41/CitizenDialogue.txt`
+- [ ] `Dialog/Quest/7/tutorialGuy.txt`
+- [ ] `Dialog/Quest/0/EdwardSafehouse.txt`
+- [ ] `Dialog/Quest/31/BenDonut.txt`
+- [ ] `Dialog/Quest/31/CapeDunLostGuy.txt`
+- [ ] `Dialog/Quest/44/HotelReception.txt`
+- [ ] `Dialog/Quest/22/MichaelsBirthday.txt`
+- [ ] `Dialog/Quest/20/WTPLAthor.txt`
+- [ ] `Dialog/Quest/20/WTPLBernd.txt`
+- [ ] `Dialog/Quest/20/WTPLBot.txt`
+- [ ] `Dialog/Quest/20/WTPLJason.txt`
+- [ ] `Dialog/Quest/20/WTPLMichael.txt`
+- [ ] `Dialog/Quest/20/WTPLSequence.txt`
+- [ ] `Dialog/Quest/10/athorEscape.txt`
+- [ ] `Dialog/Quest/10/athorPipe.txt`
+- [ ] `Dialog/Quest/10/jasonEscape.txt`
+- [ ] `Dialog/Quest/10/michaelEscape.txt`
+- [ ] `Dialog/Quest/18/EdwardBTTP.txt`
+- [ ] `Dialog/Quest/18/NativeBTTP.txt`
+- [ ] `Dialog/Quest/15/EdwardTrapped.txt`
+- [ ] `Dialog/Quest/15/HenryTrapped.txt`
+- [ ] `Dialog/Quest/15/NativeTrapped.txt`
+- [ ] `Dialog/Quest/15/WestWoodTrapped.txt`
+- [ ] `Dialog/Quest/43/Passenger.txt`
+- [ ] `Dialog/Quest/43/TaxiGuild.txt`
+- [ ] `Dialog/Quest/32/EdwardEpilogue.txt`
+- [ ] `Dialog/Quest/47/AgentPC.txt`
+- [ ] `Dialog/Quest/47/Edward.txt`
+- [ ] `Dialog/Quest/45/RacingMaster.txt`
+- [ ] `Dialog/Quest/37/CrimsonTrain.txt`
+- [ ] `Dialog/Quest/37/GeneralAgent.txt`
+- [ ] `Dialog/Quest/37/Interrogation.txt`
+- [ ] `Dialog/Quest/37/Retributionist.txt`
+- [ ] `Dialog/Quest/37/RobberySequence.txt`
+- [ ] `Dialog/Quest/37/ShootoutSequence.txt`
+- [ ] `Dialog/Quest/37/StableSequence.txt`
+- [ ] `Dialog/Quest/37/TrainSequence.txt`
+- [ ] `Dialog/Quest/37/WestWood.txt`
+- [ ] `Dialog/Quest/12/CrimsonHoloTower.txt`
+- [ ] `Dialog/Quest/12/CrimsonTower.txt`
+- [ ] `Dialog/Quest/12/EdwardTower.txt`
+- [ ] `Dialog/Quest/12/NukeTower.txt`
+- [ ] `Dialog/Quest/16/Edwin.txt`
+- [ ] `Dialog/Quest/16/Family.txt`
+- [ ] `Dialog/Quest/50/crimson.txt`
+- [ ] `Dialog/Quest/50/edwardcoms.txt`
+- [ ] `Dialog/Quest/50/edwardyoung.txt`
+- [ ] `Dialog/Quest/50/ending.txt`
+- [ ] `Dialog/Quest/50/mim.txt`
+- [ ] `Dialog/Quest/50/protector.txt`
+- [ ] `Dialog/Quest/4/PizzaAthor.txt`
+- [ ] `Dialog/Quest/40/Police.txt`
+- [ ] `Dialog/Quest/38/Athor.txt`
+- [ ] `Dialog/Quest/38/Fred.txt`
+- [ ] `Dialog/Quest/1/EdwardThunder.txt`
+- [ ] `Dialog/Quest/28/Dude.txt`
+- [ ] `Dialog/Quest/34/Bill.txt`
+- [ ] `Dialog/Quest/34/Bjornd.txt`
+- [ ] `Dialog/Quest/34/DunCrimson.txt`
+- [ ] `Dialog/Quest/34/DunLord.txt`
+- [ ] `Dialog/Quest/34/Erombur.txt`
+- [ ] `Dialog/Quest/34/Guard.txt`
+- [ ] `Dialog/Quest/34/Hansel.txt`
+- [ ] `Dialog/Quest/34/Jano.txt`
+- [ ] `Dialog/Quest/34/Mages.txt`
+- [ ] `Dialog/Quest/34/PlayerNames.txt`
+- [ ] `Dialog/Quest/34/Sage.txt`
+- [ ] `Dialog/Quest/34/Tom.txt`
+- [ ] `Dialog/Random/CostumeRemarks.txt`
+- [ ] `Dialog/Random/DealDamageAnimal.txt`
+- [ ] `Dialog/Random/DealDamageBug.txt`
+- [ ] `Dialog/Random/DealDamageCrab.txt`
+- [ ] `Dialog/Random/DealDamageFish.txt`
+- [ ] `Dialog/Random/DealDamageNative.txt`
+- [ ] `Dialog/Random/DealDamageNpc.txt`
+- [ ] `Dialog/Random/DealDamageRobo.txt`
+- [ ] `Dialog/Random/DealDamageSpooder.txt`
+- [ ] `Dialog/Random/DealDamageViking.txt`
+- [ ] `Dialog/Random/Dialogues_1525.txt`
+- [ ] `Dialog/Random/Dialogues_1640.txt`
+- [ ] `Dialog/Random/Dialogues_1700.txt`
+- [ ] `Dialog/Random/Dialogues_1800.txt`
+- [ ] `Dialog/Random/Dialogues_1900.txt`
+- [ ] `Dialog/Random/Dialogues_1950.txt`
+- [ ] `Dialog/Random/Dialogues_2000.txt`
+- [ ] `Dialog/Random/Dialogues_2000Alt.txt`
+- [ ] `Dialog/Random/MayorAthor.txt`
+- [ ] `Dialog/Random/MayorPizza.txt`
+- [ ] `Dialog/Random/NpcReactions.txt`
+- [ ] `Dialog/Random/OtherMe.txt`
+- [ ] `Dialog/Random/Question_1525.txt`
+- [ ] `Dialog/Random/Question_1640.txt`
+- [ ] `Dialog/Random/Question_1700.txt`
+- [ ] `Dialog/Random/Question_1800.txt`
+- [ ] `Dialog/Random/Question_1900.txt`
+- [ ] `Dialog/Random/Question_1950.txt`
+- [ ] `Dialog/Random/Question_2000.txt`
+- [ ] `Dialog/Random/Question_2000Alt.txt`
+- [ ] `Dialog/Random/ReactDialogueCar.txt`
+- [ ] `Dialog/Random/ReactDialogueFuturistic.txt`
+- [ ] `Dialog/Random/ReactDialogueStrange.txt`
+- [ ] `Dialog/Random/ReactQuest.txt`
+- [ ] `Dialog/Random/Sequence.txt`
+- [ ] `Dialog/Random/TimeAgent.txt`
+- [ ] `Dialog/Random/TrainingBot.txt`
+
+**Interaction** (4)
+- [ ] `Interaction/BulletinBoard.txt`
+- [ ] `Interaction/Door_home.txt`
+- [ ] `Interaction/Door_homeHalloween.txt`
+- [ ] `Interaction/Misc.txt`
+
+**Intro** (5)
+- [ ] `Intro/ACTI.txt`
+- [ ] `Intro/ACTII.txt`
+- [ ] `Intro/ACTIII.txt`
+- [ ] `Intro/ACTIV.txt`
+- [ ] `Intro/ReleaseDates.txt`
+
+**Npc** (6)
+- [ ] `Npc/ANIname.txt`
+- [ ] `Npc/FamilyNames1500.txt`
+- [ ] `Npc/FamilyNames1900.txt`
+- [ ] `Npc/FemaleNames.txt`
+- [ ] `Npc/MaleNames.txt`
+- [ ] `Npc/NPCname.txt`
+
+**Options** (6)
+- [ ] `Options/Controls.txt`
+- [ ] `Options/Gameplay.txt`
+- [ ] `Options/Graphics.txt`
+- [ ] `Options/Options.txt`
+- [ ] `Options/QuestLogColor.txt`
+- [ ] `Options/Sound.txt`
+
+**Programs** (16)
+- [ ] `Programs/0PetCapsule.txt`
+- [ ] `Programs/1Commands.txt`
+- [ ] `Programs/2ArchiveDisk B.txt`
+- [ ] `Programs/2ArchiveDisk C.txt`
+- [ ] `Programs/2ArchiveDisk.txt`
+- [ ] `Programs/2ArchiveDiskB.txt`
+- [ ] `Programs/2ArchiveDiskC.txt`
+- [ ] `Programs/3Override.txt`
+- [ ] `Programs/4RecallCar.txt`
+- [ ] `Programs/5TimeTravelLog.txt`
+- [ ] `Programs/CheeseBoy.txt`
+- [ ] `Programs/_DiskName.txt`
+- [ ] `Programs/closeperipheral.txt`
+- [ ] `Programs/helloworld.txt`
+- [ ] `Programs/openperipheral.txt`
+- [ ] `Programs/overloadconduit.txt`
+
+**Quests** (48)
+- [ ] `Quests/Quests.txt`
+- [ ] `Quests/3/QuestDescription.txt`
+- [ ] `Quests/54/QuestDescription.txt`
+- [ ] `Quests/39/QuestDescription.txt`
+- [ ] `Quests/23/QuestDescription.txt`
+- [ ] `Quests/33/QuestDescription.txt`
+- [ ] `Quests/8/QuestDescription.txt`
+- [ ] `Quests/5/QuestDescription.txt`
+- [ ] `Quests/17/QuestDescription.txt`
+- [ ] `Quests/26/QuestDescription.txt`
+- [ ] `Quests/27/QuestDescription.txt`
+- [ ] `Quests/46/QuestDescription.txt`
+- [ ] `Quests/21/QuestDescription.txt`
+- [ ] `Quests/9/QuestDescription.txt`
+- [ ] `Quests/48/QuestDescription.txt`
+- [ ] `Quests/2/QuestDescription.txt`
+- [ ] `Quests/11/QuestDescription.txt`
+- [ ] `Quests/25/QuestDescription.txt`
+- [ ] `Quests/13/QuestDescription.txt`
+- [ ] `Quests/6/QuestDescription.txt`
+- [ ] `Quests/14/QuestDescription.txt`
+- [ ] `Quests/19/QuestDescription.txt`
+- [ ] `Quests/29/QuestDescription.txt`
+- [ ] `Quests/30/QuestDescription.txt`
+- [ ] `Quests/53/QuestDescription.txt`
+- [ ] `Quests/49/QuestDescription.txt`
+- [ ] `Quests/24/QuestDescription.txt`
+- [ ] `Quests/51/QuestDescription.txt`
+- [ ] `Quests/36/QuestDescription.txt`
+- [ ] `Quests/52/QuestDescription.txt`
+- [ ] `Quests/7/QuestDescription.txt`
+- [ ] `Quests/0/QuestDescription.txt`
+- [ ] `Quests/22/QuestDescription.txt`
+- [ ] `Quests/20/QuestDescription.txt`
+- [ ] `Quests/10/QuestDescription.txt`
+- [ ] `Quests/18/QuestDescription.txt`
+- [ ] `Quests/15/QuestDescription.txt`
+- [ ] `Quests/32/QuestDescription.txt`
+- [ ] `Quests/47/QuestDescription.txt`
+- [ ] `Quests/37/QuestDescription.txt`
+- [ ] `Quests/12/QuestDescription.txt`
+- [ ] `Quests/16/QuestDescription.txt`
+- [ ] `Quests/50/QuestDescription.txt`
+- [ ] `Quests/4/QuestDescription.txt`
+- [ ] `Quests/38/QuestDescription.txt`
+- [ ] `Quests/1/QuestDescription.txt`
+- [ ] `Quests/28/QuestDescription.txt`
+- [ ] `Quests/34/QuestDescription.txt`
+
+**Radio** (38)
+- [ ] `Radio/Fillers.txt`
+- [ ] `Radio/Pine80Alt2/calltalk.txt`
+- [ ] `Radio/Pine80Alt2/description.txt`
+- [ ] `Radio/Pine80Alt2/phrases.txt`
+- [ ] `Radio/Fred/calltalk.txt`
+- [ ] `Radio/Fred/description.txt`
+- [ ] `Radio/Fred/interview.txt`
+- [ ] `Radio/Fred/interview2023.txt`
+- [ ] `Radio/Fred/phrases.txt`
+- [ ] `Radio/Pine70/calltalk.txt`
+- [ ] `Radio/Pine70/description.txt`
+- [ ] `Radio/Pine70/phrases.txt`
+- [ ] `Radio/Pine2040/calltalk.txt`
+- [ ] `Radio/Pine2040/description.txt`
+- [ ] `Radio/Pine2040/phrases.txt`
+- [ ] `Radio/Andrey/calltalk.txt`
+- [ ] `Radio/Andrey/description.txt`
+- [ ] `Radio/Andrey/phrases.txt`
+- [ ] `Radio/Pine2000Alt/calltalk.txt`
+- [ ] `Radio/Pine2000Alt/description.txt`
+- [ ] `Radio/Pine2000Alt/phrases.txt`
+- [ ] `Radio/Pine80/calltalk.txt`
+- [ ] `Radio/Pine80/description.txt`
+- [ ] `Radio/Pine80/phrases.txt`
+- [ ] `Radio/Pine90/calltalk.txt`
+- [ ] `Radio/Pine90/description.txt`
+- [ ] `Radio/Pine90/phrases.txt`
+- [ ] `Radio/Isla do Porto/description.txt`
+- [ ] `Radio/Isla do Porto/phrases.txt`
+- [ ] `Radio/Pine90Alt/calltalk.txt`
+- [ ] `Radio/Pine90Alt/description.txt`
+- [ ] `Radio/Pine90Alt/phrases.txt`
+- [ ] `Radio/Pine30/calltalk.txt`
+- [ ] `Radio/Pine30/description.txt`
+- [ ] `Radio/Pine30/phrases.txt`
+- [ ] `Radio/Pine2000/calltalk.txt`
+- [ ] `Radio/Pine2000/description.txt`
+- [ ] `Radio/Pine2000/phrases.txt`
+
+**UI** (19)
+- [ ] `UI/HackDescr.txt`
+- [ ] `UI/HackElement.txt`
+- [ ] `UI/HackFeedback.txt`
+- [ ] `UI/SafeHouseTraderUI.txt`
+- [ ] `UI/arcade.txt`
+- [ ] `UI/boxInv.txt`
+- [ ] `UI/displayText.txt`
+- [ ] `UI/endscreen.txt`
+- [ ] `UI/fragmentChecker.txt`
+- [ ] `UI/hoverHolo.txt`
+- [ ] `UI/mainUI.txt`
+- [ ] `UI/mrcrafty.txt`
+- [ ] `UI/plc.txt`
+- [ ] `UI/plcBoot.txt`
+- [ ] `UI/plcReturn.txt`
+- [ ] `UI/programFeedBack.txt`
+- [ ] `UI/qualityButtons.txt`
+- [ ] `UI/skylaneSigns.txt`
+- [ ] `UI/workbench.txt`
+
+**Welcome** (2)
+- [ ] `Welcome/File.txt`
+- [ ] `Welcome/Title.txt`
+
+</details>
